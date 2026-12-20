@@ -1,0 +1,26 @@
+# 签名密钥（含私钥，严禁提交到公开仓库）
+build/bridge.jks
+*.jks
+*.keystore
+
+# 签名密码等敏感信息
+*.idsig
+
+# 构建中间产物
+build/base.apk
+build/aligned.apk
+build/classes.dex
+build/classes/
+build/dex/
+build/gen/
+
+# macOS 系统文件
+.DS_Store
+**/.DS_Store
+
+# IDE 与临时文件
+*.iml
+.idea/
+.openidea/
+*.swp
+*~
